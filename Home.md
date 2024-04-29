@@ -1,3 +1,3 @@
 Welcome to the Clangen-Modding-Tool wiki!
 
-[Installation Guide](Installation-and-Setup.md)
+[Installation Guide](./Installation-and-Setup.md)
